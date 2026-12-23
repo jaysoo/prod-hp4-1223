@@ -2,9 +2,6 @@
   "name": "@org/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {
-    "postinstall": "cargo build --manifest-path native/Cargo.toml"
-  },
   "private": true,
   "devDependencies": {
     "@eslint/js": "^10.0.1",
